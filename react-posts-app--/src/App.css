@@ -1,0 +1,19 @@
+.panigation button{
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  background: #ddd;
+  border-radius: 5px;
+}
+
+.panigation button.active{
+  background: #007bff;
+  color: white;
+}
+
+.loader{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
